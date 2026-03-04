@@ -22,7 +22,7 @@
     "leaflet": "^1.9.4",
     "leaflet-defaulticon-compatibility": "^0.1.2",
     "leaflet.fullscreen": "^4.0.0",
-    "next": "15.3.2",
+    "next": "15.3.8",
     "next-auth": "^4.24.11",
     "rate-limiter-flexible": "^7.1.0",
     "react": "^19.0.0",
